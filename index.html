@@ -31,9 +31,10 @@
   .brand em { font-style:normal; color:var(--accent); }
   .tag { margin-top:4px; font-size:11px; color:var(--dim); letter-spacing:.04em; }
   .topRight { display:flex; align-items:center; gap:8px; pointer-events:auto; }
-  .pill.build { color:#cfe0ff; background:rgba(90,130,255,.12); border-color:rgba(120,160,255,.35); }
-  .pill { pointer-events:auto; font-size:11px; color:#cfe9d9; background:rgba(56,224,123,.10);
-    border:1px solid rgba(56,224,123,.35); padding:6px 10px; border-radius:999px; white-space:nowrap; }
+  .pill.build { color:#dbe6ff; background:rgba(8,12,18,.88); border-color:rgba(120,160,255,.45); }
+  .pill { pointer-events:auto; font-size:11px; color:#d8f3e4; background:rgba(8,12,18,.88);
+    border:1px solid rgba(56,224,123,.45); padding:6px 11px; border-radius:999px; white-space:nowrap;
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 
   .bottom { position:absolute; left:0; right:0; bottom:0; padding: 0 16px calc(16px + env(safe-area-inset-bottom));
     display:grid; grid-template-columns: 1fr auto; grid-template-areas: "stick buttons" "hint hint" "foot foot";
